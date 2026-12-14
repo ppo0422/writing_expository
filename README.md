@@ -1,1 +1,1 @@
-# writing_explanation
+# writing_expository
